@@ -388,7 +388,25 @@ function App() {
       </main>
       
       <footer className="footer">
-        WeatherApp · Weather information powered by Open-Meteo
+        <div className="footer-container">
+          <div className="footer-left">
+            <h2>🌤️ WeatherApp</h2>
+            <p>Weather information powered by Open-Meteo</p>
+            <p className="footer-credit">Developed by Shazia Anwar with <span>&hearts;</span></p>
+          </div>
+          
+          <div className="footer-right">
+            <h3>About PM Accelerator</h3>
+            <p>
+              Product Manager Accelerator helps aspiring and current
+              Product Managers grow their careers through professional
+              training, mentorship, and career development programs.
+            </p>
+            <a href="https://www.pmaccelerator.io/" target="_blank" rel="noreferrer">
+              Visit PM Accelerator →
+            </a>
+          </div>
+        </div>
       </footer>
     </div>
   )
